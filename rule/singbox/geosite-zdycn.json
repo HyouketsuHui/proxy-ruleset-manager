@@ -3,44 +3,44 @@
     "rules": [
         {
             "domain": [
-                "ok.youko.cc.cd",
-                "home.nicoioamca.cn",
-                "ok.1653.us.ci",
                 "code1.newcli.com",
-                "od.catimage.work",
-                "emby.axuitomo.ggff.net",
-                "ok.liuerao.dpdns.org",
                 "vip.ffzy-online1.com",
                 "vip.dytt-cinema.com",
-                "vip.dytt-cine.com",
                 "emby.enic65.eu.org",
+                "okemby.wangjunqiang.indevs.in",
+                "ok.liuerao.dpdns.org",
+                "home.nicoioamca.cn",
+                "ok.youko.cc.cd",
+                "vip.dytt-cine.com",
                 "yyv14.qwe132456.cc",
-                "blog.laoda.de",
+                "emby.axuitomo.ggff.net",
+                "od.catimage.work",
                 "api.ikuncode.ai",
-                "okemby.wangjunqiang.dev",
-                "okemby.wangjunqiang.indevs.in"
+                "ok.1653.us.ci",
+                "blog.laoda.de",
+                "okemby.wangjunqiang.dev"
             ]
         },
         {
             "domain_suffix": [
-                "cdnlz22.com",
-                "ffzy-plays.com",
-                "kimivod.com",
                 "acgrip.com",
+                "cdnlz22.com",
+                "viva-la-vita.org",
+                "gh-proxy.com",
+                "jiansouti.com",
+                "booklink.me",
+                "lzcdn23.com",
+                "amiao.co",
+                "ffzy-plays.com",
+                "appmiu.com",
+                "ffzy-play2.com",
+                "huawei8.live",
+                "jianfacb.com",
+                "kimivod.com",
                 "gh-proxy.org",
                 "lzcdn31.com",
-                "huawei8.live",
-                "gh-proxy.com",
-                "lzcdn23.com",
-                "7yzzz.lat",
-                "ffzy-play2.com",
                 "youshu.me",
-                "amiao.co",
-                "jiansouti.com",
-                "viva-la-vita.org",
-                "booklink.me",
-                "appmiu.com",
-                "jianfacb.com"
+                "7yzzz.lat"
             ]
         }
     ]
