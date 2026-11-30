@@ -3,44 +3,44 @@
     "rules": [
         {
             "domain": [
-                "code1.newcli.com",
-                "vip.ffzy-online1.com",
+                "emby.axuitomo.ggff.net",
+                "yyv14.qwe132456.cc",
+                "okemby.wangjunqiang.dev",
+                "od.catimage.work",
+                "vip.dytt-cine.com",
                 "vip.dytt-cinema.com",
-                "emby.enic65.eu.org",
-                "okemby.wangjunqiang.indevs.in",
-                "ok.liuerao.dpdns.org",
                 "home.nicoioamca.cn",
                 "ok.youko.cc.cd",
-                "vip.dytt-cine.com",
-                "yyv14.qwe132456.cc",
-                "emby.axuitomo.ggff.net",
-                "od.catimage.work",
                 "api.ikuncode.ai",
+                "emby.enic65.eu.org",
+                "ok.liuerao.dpdns.org",
                 "ok.1653.us.ci",
-                "blog.laoda.de",
-                "okemby.wangjunqiang.dev"
+                "vip.ffzy-online1.com",
+                "code1.newcli.com",
+                "okemby.wangjunqiang.indevs.in",
+                "blog.laoda.de"
             ]
         },
         {
             "domain_suffix": [
-                "acgrip.com",
-                "cdnlz22.com",
                 "viva-la-vita.org",
-                "gh-proxy.com",
-                "jiansouti.com",
-                "booklink.me",
-                "lzcdn23.com",
                 "amiao.co",
-                "ffzy-plays.com",
-                "appmiu.com",
+                "jiansouti.com",
+                "lzcdn31.com",
                 "ffzy-play2.com",
-                "huawei8.live",
+                "gh-proxy.com",
                 "jianfacb.com",
                 "kimivod.com",
-                "gh-proxy.org",
-                "lzcdn31.com",
+                "booklink.me",
+                "huawei8.live",
                 "youshu.me",
-                "7yzzz.lat"
+                "acgrip.com",
+                "gh-proxy.org",
+                "ffzy-plays.com",
+                "7yzzz.lat",
+                "lzcdn23.com",
+                "cdnlz22.com",
+                "appmiu.com"
             ]
         }
     ]
