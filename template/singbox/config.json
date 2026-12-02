@@ -378,13 +378,6 @@
     "rule_set": [
       {
         "type": "remote",
-        "tag": "geosite-n1download",
-        "format": "binary",
-        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-n1download.srs",
-        "download_detour": "下载 (海外服务)"
-      },
-      {
-        "type": "remote",
         "tag": "geosite-lor",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-lor.srs",
@@ -399,6 +392,13 @@
       },
       {
         "type": "remote",
+        "tag": "geosite-webstatic",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-webstatic.srs",
+        "download_detour": "下载 (海外服务)"
+      },
+      {
+        "type": "remote",
         "tag": "geosite-download",
         "format": "binary",
         "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-download.srs",
@@ -406,16 +406,16 @@
       },
       {
         "type": "remote",
-        "tag": "geosite-zdycn",
+        "tag": "geosite-n1download",
         "format": "binary",
-        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-zdycn.srs",
+        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-n1download.srs",
         "download_detour": "下载 (海外服务)"
       },
       {
         "type": "remote",
-        "tag": "geosite-webstatic",
+        "tag": "geosite-zdycn",
         "format": "binary",
-        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-webstatic.srs",
+        "url": "https://raw.githubusercontent.com/vstar37/proxy-ruleset-manager/main/rule/singbox/geosite-zdycn.srs",
         "download_detour": "下载 (海外服务)"
       },
       {

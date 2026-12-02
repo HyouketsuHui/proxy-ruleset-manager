@@ -3,18 +3,16 @@
     "rules": [
         {
             "domain": [
-                "www.nicoioamca.cn",
-                "mf.nicoioamca.cn",
-                "fc.lyz05.cn",
-                "api.ikuncode.cc"
+                "api.ikuncode.cc",
+                "fc.lyz05.cn"
             ]
         },
         {
             "domain_suffix": [
                 "35xss.com",
                 "mikanani.me",
-                "zoovilleforum.net",
                 "oreno3d.com",
+                "zoovilleforum.net",
                 "derpibooru.org"
             ]
         }
