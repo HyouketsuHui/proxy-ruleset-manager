@@ -3,43 +3,43 @@
     "rules": [
         {
             "domain": [
-                "okemby.wangjunqiang.dev",
-                "emby.enic65.eu.org",
-                "api.ikuncode.ai",
-                "ok.youko.cc.cd",
-                "okemby.wangjunqiang.indevs.in",
-                "vip.ffzy-online1.com",
-                "yyv14.qwe132456.cc",
                 "od.catimage.work",
-                "emby.axuitomo.ggff.net",
+                "emby.enic65.eu.org",
+                "ok.youko.cc.cd",
+                "okemby.wangjunqiang.dev",
                 "blog.laoda.de",
-                "ok.liuerao.dpdns.org",
+                "okemby.wangjunqiang.indevs.in",
                 "vip.dytt-cine.com",
+                "yyv14.qwe132456.cc",
+                "ok.liuerao.dpdns.org",
                 "ok.1653.us.ci",
-                "vip.dytt-cinema.com",
-                "code1.newcli.com"
+                "api.ikuncode.ai",
+                "code1.newcli.com",
+                "emby.axuitomo.ggff.net",
+                "vip.ffzy-online1.com",
+                "vip.dytt-cinema.com"
             ]
         },
         {
             "domain_suffix": [
-                "jianfacb.com",
-                "huawei8.live",
-                "gh-proxy.org",
-                "viva-la-vita.org",
-                "amiao.co",
-                "youshu.me",
-                "lzcdn31.com",
-                "7yzzz.lat",
-                "appmiu.com",
-                "jiansouti.com",
-                "booklink.me",
-                "kimivod.com",
-                "acgrip.com",
-                "ffzy-plays.com",
-                "lzcdn23.com",
                 "cdnlz22.com",
+                "appmiu.com",
                 "ffzy-play2.com",
-                "gh-proxy.com"
+                "amiao.co",
+                "acgrip.com",
+                "jianfacb.com",
+                "jiansouti.com",
+                "youshu.me",
+                "gh-proxy.com",
+                "booklink.me",
+                "ffzy-plays.com",
+                "gh-proxy.org",
+                "7yzzz.lat",
+                "huawei8.live",
+                "viva-la-vita.org",
+                "lzcdn31.com",
+                "lzcdn23.com",
+                "kimivod.com"
             ]
         }
     ]
