@@ -3,16 +3,16 @@
     "rules": [
         {
             "domain": [
-                "cname.vercel-dns.com",
                 "api.ikuncode.cc",
+                "fc.lyz05.cn",
                 "www.javrocket.top",
-                "fc.lyz05.cn"
+                "cname.vercel-dns.com"
             ]
         },
         {
             "domain_suffix": [
-                "35xss.com",
                 "mikanani.me",
+                "35xss.com",
                 "zoovilleforum.net",
                 "oreno3d.com",
                 "derpibooru.org"
