@@ -3,43 +3,43 @@
     "rules": [
         {
             "domain": [
+                "blog.laoda.de",
+                "yyv14.qwe132456.cc",
+                "vip.dytt-cinema.com",
+                "ok.liuerao.dpdns.org",
+                "od.catimage.work",
+                "vip.dytt-cine.com",
                 "okemby.wangjunqiang.dev",
+                "emby.enic65.eu.org",
                 "okemby.wangjunqiang.indevs.in",
-                "emby.axuitomo.ggff.net",
-                "ok.youko.cc.cd",
                 "ok.1653.us.ci",
                 "api.ikuncode.ai",
-                "yyv14.qwe132456.cc",
-                "vip.ffzy-online1.com",
-                "vip.dytt-cine.com",
                 "code1.newcli.com",
-                "od.catimage.work",
-                "ok.liuerao.dpdns.org",
-                "vip.dytt-cinema.com",
-                "blog.laoda.de",
-                "emby.enic65.eu.org"
+                "vip.ffzy-online1.com",
+                "emby.axuitomo.ggff.net",
+                "ok.youko.cc.cd"
             ]
         },
         {
             "domain_suffix": [
-                "ffzy-plays.com",
-                "kimivod.com",
-                "ffzy-play2.com",
-                "huawei8.live",
-                "lzcdn23.com",
-                "acgrip.com",
                 "gh-proxy.com",
-                "7yzzz.lat",
-                "gh-proxy.org",
+                "huawei8.live",
+                "acgrip.com",
                 "appmiu.com",
-                "jianfacb.com",
                 "jiansouti.com",
-                "viva-la-vita.org",
-                "booklink.me",
-                "youshu.me",
-                "cdnlz22.com",
+                "ffzy-plays.com",
+                "jianfacb.com",
+                "gh-proxy.org",
                 "lzcdn31.com",
-                "amiao.co"
+                "kimivod.com",
+                "lzcdn23.com",
+                "viva-la-vita.org",
+                "7yzzz.lat",
+                "ffzy-play2.com",
+                "youshu.me",
+                "booklink.me",
+                "amiao.co",
+                "cdnlz22.com"
             ]
         }
     ]
