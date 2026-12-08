@@ -4,18 +4,18 @@
         {
             "domain": [
                 "api.ikuncode.cc",
-                "cname.vercel-dns.com",
                 "www.javrocket.top",
+                "cname.vercel-dns.com",
                 "fc.lyz05.cn"
             ]
         },
         {
             "domain_suffix": [
-                "oreno3d.com",
+                "derpibooru.org",
                 "35xss.com",
-                "mikanani.me",
                 "zoovilleforum.net",
-                "derpibooru.org"
+                "oreno3d.com",
+                "mikanani.me"
             ]
         }
     ]
