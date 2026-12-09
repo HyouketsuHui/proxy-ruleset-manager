@@ -3,43 +3,43 @@
     "rules": [
         {
             "domain": [
-                "ok.liuerao.dpdns.org",
-                "od.catimage.work",
-                "vip.ffzy-online1.com",
-                "api.ikuncode.ai",
-                "vip.dytt-cinema.com",
-                "emby.axuitomo.ggff.net",
-                "emby.enic65.eu.org",
-                "ok.1653.us.ci",
-                "code1.newcli.com",
-                "ok.youko.cc.cd",
                 "vip.dytt-cine.com",
                 "okemby.wangjunqiang.indevs.in",
-                "yyv14.qwe132456.cc",
+                "blog.laoda.de",
+                "ok.1653.us.ci",
+                "ok.liuerao.dpdns.org",
+                "vip.ffzy-online1.com",
+                "od.catimage.work",
                 "okemby.wangjunqiang.dev",
-                "blog.laoda.de"
+                "code1.newcli.com",
+                "api.ikuncode.ai",
+                "ok.youko.cc.cd",
+                "emby.axuitomo.ggff.net",
+                "vip.dytt-cinema.com",
+                "emby.enic65.eu.org",
+                "yyv14.qwe132456.cc"
             ]
         },
         {
             "domain_suffix": [
-                "kimivod.com",
-                "ffzy-plays.com",
-                "lzcdn31.com",
-                "gh-proxy.com",
-                "gh-proxy.org",
-                "cdnlz22.com",
-                "youshu.me",
-                "amiao.co",
-                "viva-la-vita.org",
-                "jiansouti.com",
-                "huawei8.live",
-                "appmiu.com",
-                "booklink.me",
-                "lzcdn23.com",
                 "acgrip.com",
+                "gh-proxy.com",
                 "ffzy-play2.com",
+                "lzcdn31.com",
+                "jianfacb.com",
+                "huawei8.live",
+                "amiao.co",
+                "appmiu.com",
+                "lzcdn23.com",
+                "youshu.me",
+                "booklink.me",
+                "ffzy-plays.com",
                 "7yzzz.lat",
-                "jianfacb.com"
+                "gh-proxy.org",
+                "kimivod.com",
+                "viva-la-vita.org",
+                "cdnlz22.com",
+                "jiansouti.com"
             ]
         }
     ]
