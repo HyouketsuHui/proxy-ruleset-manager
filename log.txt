@@ -1,5 +1,5 @@
-2026-12-09 18:43:39,049 - INFO - ad 规则整理完成:
-2026-12-09 18:43:39,049 - INFO - 类型: geosite
+2026-12-10 20:38:25,054 - INFO - ad 规则整理完成:
+2026-12-10 20:38:25,054 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 19
 剩余规则总数: 961
 规则分析:
@@ -9,8 +9,8 @@ domain 被过滤掉的条目数量: 19
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:39,294 - INFO - download 规则整理完成:
-2026-12-09 18:43:39,295 - INFO - 类型: geosite
+2026-12-10 20:38:25,335 - INFO - download 规则整理完成:
+2026-12-10 20:38:25,335 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 3
 规则分析:
@@ -20,8 +20,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:39,537 - INFO - webstatic 规则整理完成:
-2026-12-09 18:43:39,537 - INFO - 类型: geosite
+2026-12-10 20:38:25,569 - INFO - webstatic 规则整理完成:
+2026-12-10 20:38:25,569 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 1
 规则分析:
@@ -31,8 +31,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:39,686 - INFO - n1download 规则整理完成:
-2026-12-09 18:43:39,686 - INFO - 类型: geosite
+2026-12-10 20:38:25,739 - INFO - n1download 规则整理完成:
+2026-12-10 20:38:25,739 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 3
 规则分析:
@@ -42,8 +42,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:39,886 - INFO - zdyproxy 规则整理完成:
-2026-12-09 18:43:39,886 - INFO - 类型: geosite
+2026-12-10 20:38:25,990 - INFO - zdyproxy 规则整理完成:
+2026-12-10 20:38:25,990 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 9
 规则分析:
@@ -53,8 +53,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:40,121 - INFO - zdycn 规则整理完成:
-2026-12-09 18:43:40,121 - INFO - 类型: geosite
+2026-12-10 20:38:26,308 - INFO - zdycn 规则整理完成:
+2026-12-10 20:38:26,308 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 33
 规则分析:
@@ -64,8 +64,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:40,292 - INFO - lor 规则整理完成:
-2026-12-09 18:43:40,292 - INFO - 类型: geosite
+2026-12-10 20:38:26,477 - INFO - lor 规则整理完成:
+2026-12-10 20:38:26,477 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 4
 规则分析:
@@ -75,20 +75,20 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-09 18:43:40,342 - INFO - 转换完成: ./rule/singbox/geosite-lor.json → ./rule/surge/geosite-lor.list, ./rule/shadowrocket/geosite-lor.list
-2026-12-09 18:43:40,342 - INFO - 转换完成: ./rule/singbox/geosite-zdyproxy.json → ./rule/surge/geosite-zdyproxy.list, ./rule/shadowrocket/geosite-zdyproxy.list
-2026-12-09 18:43:40,342 - INFO - 转换完成: ./rule/singbox/geosite-n1download.json → ./rule/surge/geosite-n1download.list, ./rule/shadowrocket/geosite-n1download.list
-2026-12-09 18:43:40,343 - INFO - 转换完成: ./rule/singbox/geosite-ad.json → ./rule/surge/geosite-ad.list, ./rule/shadowrocket/geosite-ad.list
-2026-12-09 18:43:40,343 - INFO - 转换完成: ./rule/singbox/geosite-download.json → ./rule/surge/geosite-download.list, ./rule/shadowrocket/geosite-download.list
-2026-12-09 18:43:40,343 - INFO - 转换完成: ./rule/singbox/geosite-zdycn.json → ./rule/surge/geosite-zdycn.list, ./rule/shadowrocket/geosite-zdycn.list
-2026-12-09 18:43:40,343 - INFO - 转换完成: ./rule/singbox/geosite-webstatic.json → ./rule/surge/geosite-webstatic.list, ./rule/shadowrocket/geosite-webstatic.list
-2026-12-09 18:43:40,437 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdyproxy.mrs
-2026-12-09 18:43:40,532 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-lor.mrs
-2026-12-09 18:43:40,626 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdycn.mrs
-2026-12-09 18:43:40,720 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-n1download.mrs
-2026-12-09 18:43:40,814 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-webstatic.mrs
-2026-12-09 18:43:40,906 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdyporxy.mrs
-2026-12-09 18:43:40,999 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-download.mrs
-2026-12-09 18:43:41,110 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-ad.mrs
-2026-12-09 18:43:41,126 - INFO - ✅ sing-box 配置合并成功
-2026-12-09 18:43:41,126 - INFO - ✅ 已将配置文件移动至: /home/runner/work/proxy-ruleset-manager/proxy-ruleset-manager/template/singbox/config.json
+2026-12-10 20:38:26,526 - INFO - 转换完成: ./rule/singbox/geosite-lor.json → ./rule/surge/geosite-lor.list, ./rule/shadowrocket/geosite-lor.list
+2026-12-10 20:38:26,526 - INFO - 转换完成: ./rule/singbox/geosite-zdyproxy.json → ./rule/surge/geosite-zdyproxy.list, ./rule/shadowrocket/geosite-zdyproxy.list
+2026-12-10 20:38:26,526 - INFO - 转换完成: ./rule/singbox/geosite-n1download.json → ./rule/surge/geosite-n1download.list, ./rule/shadowrocket/geosite-n1download.list
+2026-12-10 20:38:26,527 - INFO - 转换完成: ./rule/singbox/geosite-ad.json → ./rule/surge/geosite-ad.list, ./rule/shadowrocket/geosite-ad.list
+2026-12-10 20:38:26,527 - INFO - 转换完成: ./rule/singbox/geosite-download.json → ./rule/surge/geosite-download.list, ./rule/shadowrocket/geosite-download.list
+2026-12-10 20:38:26,527 - INFO - 转换完成: ./rule/singbox/geosite-zdycn.json → ./rule/surge/geosite-zdycn.list, ./rule/shadowrocket/geosite-zdycn.list
+2026-12-10 20:38:26,527 - INFO - 转换完成: ./rule/singbox/geosite-webstatic.json → ./rule/surge/geosite-webstatic.list, ./rule/shadowrocket/geosite-webstatic.list
+2026-12-10 20:38:26,615 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdyproxy.mrs
+2026-12-10 20:38:26,698 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-lor.mrs
+2026-12-10 20:38:26,782 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdycn.mrs
+2026-12-10 20:38:26,865 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-n1download.mrs
+2026-12-10 20:38:26,947 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-webstatic.mrs
+2026-12-10 20:38:27,034 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-zdyporxy.mrs
+2026-12-10 20:38:27,119 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-download.mrs
+2026-12-10 20:38:27,213 - INFO - 成功生成 MRS 文件: ./rule/clash/geosite-ad.mrs
+2026-12-10 20:38:27,227 - INFO - ✅ sing-box 配置合并成功
+2026-12-10 20:38:27,227 - INFO - ✅ 已将配置文件移动至: /home/runner/work/proxy-ruleset-manager/proxy-ruleset-manager/template/singbox/config.json
