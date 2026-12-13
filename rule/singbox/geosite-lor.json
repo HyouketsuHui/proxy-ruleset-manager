@@ -4,9 +4,9 @@
         {
             "domain_suffix": [
                 "pvp.net",
+                "riotcdn.net",
                 "riotgames.com",
-                "si.riotgames.com",
-                "riotcdn.net"
+                "si.riotgames.com"
             ]
         }
     ]
