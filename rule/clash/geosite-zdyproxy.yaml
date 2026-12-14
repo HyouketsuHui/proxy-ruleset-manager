@@ -1,10 +1,10 @@
 payload:
   - 'www.javrocket.top'
-  - 'cname.vercel-dns.com'
   - 'api.ikuncode.cc'
   - 'fc.lyz05.cn'
-  - '+.35xss.com'
-  - '+.oreno3d.com'
+  - 'cname.vercel-dns.com'
   - '+.derpibooru.org'
   - '+.zoovilleforum.net'
+  - '+.oreno3d.com'
   - '+.mikanani.me'
+  - '+.35xss.com'
