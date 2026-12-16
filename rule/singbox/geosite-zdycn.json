@@ -3,43 +3,43 @@
     "rules": [
         {
             "domain": [
-                "vip.dytt-cine.com",
-                "code1.newcli.com",
-                "blog.laoda.de",
-                "od.catimage.work",
-                "okemby.wangjunqiang.indevs.in",
-                "ok.youko.cc.cd",
-                "ok.liuerao.dpdns.org",
                 "api.ikuncode.ai",
+                "ok.youko.cc.cd",
+                "vip.dytt-cine.com",
+                "vip.ffzy-online1.com",
                 "ok.1653.us.ci",
+                "okemby.wangjunqiang.indevs.in",
                 "emby.enic65.eu.org",
-                "emby.axuitomo.ggff.net",
-                "okemby.wangjunqiang.dev",
-                "yyv14.qwe132456.cc",
                 "vip.dytt-cinema.com",
-                "vip.ffzy-online1.com"
+                "od.catimage.work",
+                "yyv14.qwe132456.cc",
+                "ok.liuerao.dpdns.org",
+                "blog.laoda.de",
+                "emby.axuitomo.ggff.net",
+                "code1.newcli.com",
+                "okemby.wangjunqiang.dev"
             ]
         },
         {
             "domain_suffix": [
+                "cdnlz22.com",
                 "booklink.me",
-                "amiao.co",
-                "7yzzz.lat",
-                "gh-proxy.org",
+                "acgrip.com",
                 "viva-la-vita.org",
-                "huawei8.live",
+                "7yzzz.lat",
+                "kimivod.com",
                 "lzcdn31.com",
-                "appmiu.com",
+                "lzcdn23.com",
+                "ffzy-plays.com",
                 "youshu.me",
                 "ffzy-play2.com",
-                "kimivod.com",
-                "acgrip.com",
-                "gh-proxy.com",
-                "lzcdn23.com",
-                "jiansouti.com",
                 "jianfacb.com",
-                "ffzy-plays.com",
-                "cdnlz22.com"
+                "huawei8.live",
+                "appmiu.com",
+                "jiansouti.com",
+                "gh-proxy.com",
+                "gh-proxy.org",
+                "amiao.co"
             ]
         }
     ]
