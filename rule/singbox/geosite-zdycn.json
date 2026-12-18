@@ -3,43 +3,43 @@
     "rules": [
         {
             "domain": [
-                "emby.axuitomo.ggff.net",
-                "vip.dytt-cine.com",
-                "vip.ffzy-online1.com",
-                "okemby.wangjunqiang.dev",
-                "yyv14.qwe132456.cc",
-                "ok.youko.cc.cd",
-                "ok.1653.us.ci",
                 "okemby.wangjunqiang.indevs.in",
-                "api.ikuncode.ai",
-                "blog.laoda.de",
-                "ok.liuerao.dpdns.org",
-                "code1.newcli.com",
+                "ok.1653.us.ci",
+                "ok.youko.cc.cd",
                 "od.catimage.work",
+                "yyv14.qwe132456.cc",
+                "blog.laoda.de",
+                "vip.dytt-cine.com",
                 "vip.dytt-cinema.com",
-                "emby.enic65.eu.org"
+                "emby.axuitomo.ggff.net",
+                "code1.newcli.com",
+                "ok.liuerao.dpdns.org",
+                "okemby.wangjunqiang.dev",
+                "api.ikuncode.ai",
+                "emby.enic65.eu.org",
+                "vip.ffzy-online1.com"
             ]
         },
         {
             "domain_suffix": [
-                "gh-proxy.org",
-                "appmiu.com",
-                "lzcdn31.com",
-                "ffzy-plays.com",
-                "jianfacb.com",
-                "cdnlz22.com",
-                "gh-proxy.com",
                 "7yzzz.lat",
-                "acgrip.com",
-                "jiansouti.com",
-                "huawei8.live",
-                "youshu.me",
+                "jianfacb.com",
+                "appmiu.com",
+                "kimivod.com",
+                "ffzy-plays.com",
+                "gh-proxy.com",
+                "lzcdn23.com",
+                "gh-proxy.org",
                 "viva-la-vita.org",
                 "ffzy-play2.com",
-                "lzcdn23.com",
-                "booklink.me",
+                "jiansouti.com",
+                "cdnlz22.com",
                 "amiao.co",
-                "kimivod.com"
+                "booklink.me",
+                "huawei8.live",
+                "acgrip.com",
+                "lzcdn31.com",
+                "youshu.me"
             ]
         }
     ]
