@@ -1,10 +1,10 @@
 payload:
-  - 'api.ikuncode.cc'
   - 'cname.vercel-dns.com'
+  - 'api.ikuncode.cc'
   - 'fc.lyz05.cn'
   - 'www.javrocket.top'
-  - '+.35xss.com'
   - '+.mikanani.me'
-  - '+.oreno3d.com'
   - '+.zoovilleforum.net'
+  - '+.oreno3d.com'
   - '+.derpibooru.org'
+  - '+.35xss.com'
